@@ -13,7 +13,28 @@
 </head>
 <body>
 <header id="top">
-<div class="sky" aria-hidden="true"><div class="scene"><canvas width="1774" height="887"></canvas><canvas width="1774" height="887"></canvas><div class="windows"></div></div></div>
+<div class="sky" aria-hidden="true"><div class="scene"><canvas width="1774" height="887"></canvas><canvas width="1774" height="887"></canvas><svg class="power-lines" viewBox="0 0 1774 887" preserveAspectRatio="none" aria-hidden="true">
+  <defs>
+    <!-- Two spans behind the laptop and the left edge of the sleeve. -->
+    <clipPath id="cable-gap"><path d="M1200 440H1447L1443 484 1439 498 1429 503 1425 512 1415 515 1398 477 1333 475 1356 531H1200Z"/></clipPath>
+    <path id="span" d="M1251 477Q1340 529 1444 482M1250 494Q1342 545 1440 497"/>
+    <linearGradient id="pole-depth" x2="0" y2="1">
+      <stop stop-color="currentColor"/><stop offset=".75" stop-color="currentColor" stop-opacity=".93"/><stop offset="1" stop-color="currentColor" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+  <g clip-path="url(#cable-gap)" fill="none">
+    <use href="#span" stroke="#ffb66d" stroke-width="2.1" opacity=".57" y="-.7"/>
+    <use href="#span" stroke="currentColor" stroke-width="1.65"/>
+  </g>
+  <path fill="url(#pole-depth)" d="M1235 469h5l2 227h-8z"/>
+  <g fill="currentColor" shape-rendering="crispEdges">
+    <path d="M1221 482h34v4h-34zM1226 498h27v3h-27zM1234 470h7v4h-7z"/>
+    <path d="M1224 477h4v6h-4zM1223 478h6v2h-6zM1249 475h4v8h-4zM1248 477h6v3h-6zM1248 492h4v7h-4zM1247 493h6v2h-6z"/>
+    <path d="M1225 485h3l10 9 10-9h3l-13 13zM1249 500l-10 12v-4l7-8zM1232 542h11v3h-11zM1233 576h10v2h-10z"/>
+    <path fill="#f89957" opacity=".78" d="M1235 469h1v12h-1zM1235 501h1v140h-1zM1221 482h32v1h-32zM1226 498h23v1h-23z"/>
+  </g>
+</svg>
+<div class="windows"></div></div></div>
 <nav class="wrap" aria-label="Main">
 <a class="logo" href="#top" aria-label="Sumit Kumar home"><img src="assets/raptor.svg" alt="" width="50" height="50"></a>
 <div><a href="#work">Work</a><a href="#about">About</a><a href="#contact">Contact</a></div>

@@ -137,3 +137,6 @@ summary .skills{margin-top:4px}
 }
 .windows{position:absolute;inset:0;background:url(assets/windows.svg) center/100% 100% no-repeat;mix-blend-mode:normal;pointer-events:none}
 .night .windows{opacity:0}
+.power-lines{position:absolute;inset:0;width:100%;height:100%;color:#493452;pointer-events:none}
+.night .power-lines{color:#10102e}
+@media(prefers-reduced-motion:no-preference){.power-lines{transition:color 1.4s ease}}
