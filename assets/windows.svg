@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1774 887" preserveAspectRatio="none">
+  <!-- Daylight reflections on the skyline's glass. Darken preserves the mullions. -->
+  <defs>
+    <linearGradient id="glass" x2=".35" y2="1">
+      <stop stop-color="#48365b"/><stop offset=".57" stop-color="#65506f"/>
+      <stop offset=".58" stop-color="#806481"/><stop offset="1" stop-color="#574567"/>
+    </linearGradient>
+  </defs>
+  <path fill="#927395" d="M256 689h5v9h-5zM265 689h5v8h-5zM274 689h4v8h-4zM287 692h5v6h-5zM339 689h6v9h-6zM567 708h6v10h-6zM575 708h7v10h-7zM592 731h5v7h-5zM606 730h5v9h-5zM669 712h6v9h-6zM679 712h6v9h-6zM716 714h9v7h-9zM865 710h5v9h-5zM874 710h8v8h-8zM902 733h5v7h-5zM910 736h6v9h-6zM966 705h5v8h-5zM975 705h7v8h-7zM997 705h6v7h-6zM1010 705h7v7h-7zM1028 705h6v7h-6zM1036 705h6v7h-6zM1140 700h5v7h-5zM1154 696h10v7h-10zM1223 749h6v11h-6zM1232 750h7v10h-7z"/>
+  <g fill="url(#glass)" stroke="#402f52" stroke-width="1">
+    <rect x="85" y="712" width="26" height="29"/>
+    <rect x="278" y="809" width="26" height="32"/>
+    <rect x="514" y="745" width="13" height="24"/>
+    <rect x="538" y="745" width="12" height="23"/>
+    <rect x="592" y="760" width="6" height="10"/>
+    <rect x="626" y="757" width="9" height="12"/>
+    <rect x="641" y="757" width="10" height="13"/>
+    <rect x="738" y="831" width="21" height="25"/>
+    <rect x="991" y="757" width="8" height="15"/>
+    <rect x="1041" y="864" width="20" height="23"/>
+    <rect x="1115" y="779" width="18" height="24"/>
+    <rect x="1146" y="780" width="21" height="23"/>
+    <rect x="1254" y="795" width="8" height="12"/>
+    <path d="M1714 793l60 8v86h-60z" fill="#40345b"/><path d="M1726 794v93M1744 796v91M1760 798v89M1714 824l60 9M1714 851l60 8" stroke="#1d1735" stroke-width="4"/>
+  </g>
+  <g fill="#35274e" stroke="#34223f" stroke-width="1.5">
+    <path fill="url(#glass)" d="M86 712h24v28H86zM278 809h25v31h-25zM739 832h19v23h-19zM1042 865h18v23h-18zM1116 780h16v22h-16zM1147 781h18v21h-18z"/>
+    <path fill="none" stroke-width="2" d="M98 712v28M86 718h24M290 810v30M278 817h25M748 832v23M739 837h19M1051 865v22M1042 870h18M1124 781v21M1116 785h16M1156 781v21M1147 786h18"/>
+  </g>
+</svg>

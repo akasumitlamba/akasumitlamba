@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>BlazeDM</title>
+  <defs>
+    <linearGradient id="base" x2=".25" y2="1"><stop stop-color="#38234c"/><stop offset="1" stop-color="#100e28"/></linearGradient>
+    <linearGradient id="fire" x1=".55" y1="0" x2=".3" y2="1"><stop stop-color="#ffca44"/><stop offset=".52" stop-color="#ff6b25"/><stop offset="1" stop-color="#f32252"/></linearGradient>
+  </defs>
+  <rect width="64" height="64" rx="14" fill="url(#base)"/>
+  <path fill="url(#fire)" d="M32 4c2 12-12 15-12 27-3-2-4-6-4-10C3 35 9 52 26 57c-4-5-5-11-3-17l9 9 10-9c2 7 0 13-4 17 19-5 23-24 11-37 0 5-2 8-4 9C46 17 39 9 32 4Z"/>
+  <path fill="#ffce50" d="M32 4c2 12-12 15-12 27 7-7 15-10 15-22Z"/>
+  <path fill="#fff5cc" d="M29 23h6v11h7L32 44 22 34h7z"/>
+</svg>
