@@ -15,23 +15,23 @@
 <header id="top">
 <div class="sky" aria-hidden="true"><div class="scene"><canvas width="1774" height="887"></canvas><canvas width="1774" height="887"></canvas><svg class="power-lines" viewBox="0 0 1774 887" preserveAspectRatio="none" aria-hidden="true">
   <defs>
-    <!-- Two spans behind the laptop and the left edge of the sleeve. -->
-    <clipPath id="cable-gap"><path d="M1200 440H1447L1443 484 1439 498 1429 503 1425 512 1415 515 1398 477 1333 475 1356 531H1200Z"/></clipPath>
-    <path id="span" d="M1251 477Q1340 529 1444 482M1250 494Q1342 545 1440 497"/>
-    <linearGradient id="pole-depth" x2="0" y2="1">
-      <stop stop-color="currentColor"/><stop offset=".75" stop-color="currentColor" stop-opacity=".93"/><stop offset="1" stop-color="currentColor" stop-opacity="0"/>
-    </linearGradient>
+    <!-- The foreground figure, laptop and knee occlude the near span. -->
+    <clipPath id="cable-gap"><path d="M1210 470H1447L1442 486 1436 496 1426 503 1425 512 1415 515 1398 477 1333 475 1356 536 1341 540 1334 547 1329 556 1319 587 1305 627H1210Z"/></clipPath>
+    <path id="span" d="M1249 602Q1368 554 1448 463M1249 613Q1368 574 1446 479"/>
+    <path id="far-span" d="M1249 602Q1208 688 1098 666M1249 613Q1207 693 1093 667"/>
   </defs>
-  <g clip-path="url(#cable-gap)" fill="none">
-    <use href="#span" stroke="#ffb66d" stroke-width="2.1" opacity=".57" y="-.7"/>
-    <use href="#span" stroke="currentColor" stroke-width="1.65"/>
+  <g fill="none" stroke="currentColor">
+    <g clip-path="url(#cable-gap)">
+      <use href="#span" stroke="#ffb66d" stroke-width="2" opacity=".48" y="-.65"/>
+      <use href="#span" stroke-width="1.55"/>
+    </g>
+    <use href="#far-span" stroke-width="1.1" opacity=".77"/>
+    <path d="M1098 666Q1075 686 1037 685Q1014 711 966 715M1093 667Q1071 689 1037 687Q1014 715 966 718" stroke-width=".85" opacity=".55"/>
   </g>
-  <path fill="url(#pole-depth)" d="M1235 469h5l2 227h-8z"/>
   <g fill="currentColor" shape-rendering="crispEdges">
-    <path d="M1221 482h34v4h-34zM1226 498h27v3h-27zM1234 470h7v4h-7z"/>
-    <path d="M1224 477h4v6h-4zM1223 478h6v2h-6zM1249 475h4v8h-4zM1248 477h6v3h-6zM1248 492h4v7h-4zM1247 493h6v2h-6z"/>
-    <path d="M1225 485h3l10 9 10-9h3l-13 13zM1249 500l-10 12v-4l7-8zM1232 542h11v3h-11zM1233 576h10v2h-10z"/>
-    <path fill="#f89957" opacity=".78" d="M1235 469h1v12h-1zM1235 501h1v140h-1zM1221 482h32v1h-32zM1226 498h23v1h-23z"/>
+    <path d="M1240 596h4l1 143h-6zM1231 605h21v3h-21zM1234 615h18v2h-18zM1239 597h6v3h-6z"/>
+    <path d="M1233 602h3v4h-3zM1247 600h4v6h-4zM1247 611h4v5h-4zM1234 608h2l6 5 6-5h2l-8 8zM1249 617l-6 7v-3l4-4zM1238 647h8v2h-8zM1238 679h8v2h-8z"/>
+    <path fill="#f89957" opacity=".78" d="M1240 596h1v9h-1zM1240 618h1v80h-1zM1231 605h20v1h-20zM1234 615h15v1h-15z"/>
   </g>
 </svg>
 <div class="windows"></div></div></div>
